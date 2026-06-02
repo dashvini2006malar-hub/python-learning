@@ -35,3 +35,12 @@ print(math.sqrt(16))
 print(math.pi)
 print(math.cos(0))
 
+# Kinetic Energy Calculator
+
+mass = float(input("Enter mass (kg): "))
+velocity = float(input("Enter velocity (m/s): "))
+
+kinetic_energy = 0.5 * mass * velocity ** 2
+
+print(f"Kinetic Energy = {kinetic_energy:.2f} Joules")
+# print(kinetic_energy)
